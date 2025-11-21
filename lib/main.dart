@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:album_biblio/views/perfil_usuario.dart';
-
+import 'package:album_biblio/models/album.dart';
+import 'package:album_biblio/views/album_vista.dart';
 void main() {
   // Función principal que inicia la aplicación con el widget MyApp
   runApp(const MyApp());
@@ -27,7 +28,7 @@ class MyApp extends StatelessWidget {
       
       // 3. HOME: La primera ventana o página que se muestra al iniciar la app.
       // Ahora carga directamente el widget PerfilUsuario que acabamos de crear.
-      home: const PerfilUsuario(),
+      home: AlbumVista(album: albumDePrueba),
     );
   }
 }
